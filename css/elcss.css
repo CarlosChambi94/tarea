@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.caja1 {
+    background-color: #ffcccb; 
+    border: 10px solid #ff6347; 
+    padding: 10px;
+    text-align: center;
+}
+.caja2 {
+    background-color: #fdfd96; 
+    padding: 15px;
+}
+.contenedor {
+    background-color: #add8e6; 
+    padding: 15px;
+}
+.c1 {
+    background-color: #ffa07a; 
+    padding: 15px;
+}
+.c2 {
+    background-color: #90ee90; 
+    padding: 15px;
+}
+.c3 {
+    background-color: #dda0dd; 
+    padding: 15px;
+}
+.c4 {
+    background-color: #f08080; 
+    padding: 15px;
+}
+.c5 {
+    background-color: #fffacd; 
+    padding: 15px;
+}
+
+.caja3 {
+    background-color: #87cefa; 
+    padding: 15px;
+    text-align: center;
+}
